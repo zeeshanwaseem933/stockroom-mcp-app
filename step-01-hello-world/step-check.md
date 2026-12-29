@@ -4,9 +4,8 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 
 **Read:** `step-01-hello-world/README.md` (its Submission checklist); the files in `step-01-hello-world`; git (tracked files, tags, changes); `npm run typecheck`, `npm test` and the architecture check; the live /mcp URL, called without signing in
 
-## Exceptions to look into (2)
+## Exceptions to look into (1)
 
-- [ ] Git: no package-lock.json committed: pin versions
 - [ ] The live server (--live): it answered HTTP 403: {"type":"https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/","title":"Error 1010: Access denied","st
 
 ## What the code checked
@@ -45,9 +44,9 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | `.wrangler/` is not committed | yes |
 | `.cloudflare/` is not committed | yes |
 | `dist/` (build output) is not committed | yes |
-| A lockfile is committed | **no**: no package-lock.json committed: pin versions |
+| A lockfile is committed | yes |
 | Tag step-01-done | not checked: not tagged yet: tag the commit in GitHub Desktop once the step is finished |
-| Everything is committed | not checked: 15 changed or new file(s) not committed yet (review them in GitHub Desktop) |
+| Everything is committed | yes |
 
 **Secrets**
 
@@ -82,7 +81,7 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | --- | --- |
 | `npm run typecheck` passes | yes |
 | `npm test` passes | yes |
-| `test` summary | yes: Test Files  1 passed (1) / Tests  1 passed (1) / Duration  2.10s (tests 97%, transform 1%, worker 1%, import 1%) |
+| `test` summary | yes: Test Files  1 passed (1) / Tests  1 passed (1) / Duration  1.42s (tests 97%, worker 1%, import 1%, transform 1%) |
 
 **The live server (--live)**
 
@@ -97,4 +96,4 @@ Made by the work-checker skill (scripts/check.py). No AI: the same files always 
 | `step-01-hello-world/step-check.md` is unedited | yes |
 
 
-Seal (lets `stepcheck` confirm this report is unedited): 7d9b7bea53b67dbf
+Seal (lets `stepcheck` confirm this report is unedited): 72a458d1f1fe21ea
